@@ -71,6 +71,14 @@ npm run dev
 
 ---
 
+## 🧠 Neural Layer Documentation
+The SmartSupport AI inference engine is optimized for low-latency RAG operations.
+- **Context Window**: Dynamically managed based on token density.
+- **Streaming Internal**: Utilizes asynchronous generators for real-time UI updates.
+- **Vector Convergence**: Optimized `COSINE` similarity thresholds for cross-domain retrieval.
+
+---
+
 ## 📋 System Architecture
 
 ```mermaid

@@ -1,0 +1,19 @@
+# Environments
+.env
+backend/.env
+frontend/.env
+
+# Dependencies
+node_modules/
+backend/venv/
+backend/__pycache__/
+
+# Build/Artifacts
+dist/
+*.zip
+
+# Data
+backend/uploads/
+
+
+/AI_bot_demo

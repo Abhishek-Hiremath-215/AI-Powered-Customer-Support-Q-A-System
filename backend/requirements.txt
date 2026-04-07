@@ -1,0 +1,35 @@
+# Web framework and server
+fastapi
+uvicorn[standard]
+
+# Database and ORM
+sqlalchemy
+psycopg2-binary
+
+# Vector Database Client
+qdrant-client
+
+# Data Validation and Settings
+pydantic
+pydantic-settings
+
+# Password Hashing
+passlib[bcrypt]
+
+# HTTP Requests
+requests
+
+# File Loaders
+pymupdf
+beautifulsoup4
+
+pydantic[email]
+PyJWT
+python-multipart
+
+# --- Agentic RAG with LangChain (Fully Open Source) ---
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+sentence-transformers  # NEW: For open-source re-ranking
